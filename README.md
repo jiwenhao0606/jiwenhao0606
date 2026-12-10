@@ -37,5 +37,5 @@
 
 ## 联系
 
-- 邮箱：（待填）
+- GitHub：[@jiwenhao0606](https://github.com/jiwenhao0606)
 - 求职方向：Java 后端开发（实习 / 校招）
