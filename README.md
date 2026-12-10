@@ -35,6 +35,10 @@
 工具      Git、Maven、Docker、Postman/Apifox
 ```
 
+## 学习参考
+
+- [校园课程运营管理平台](https://github.com/jiwenhao0606/campus-course-platform) —— Spring Boot 3 + Vue 3 + 微信小程序的课程分销与佣金结算系统（工程由学长提供，用于学习与代码阅读）
+
 ## 联系
 
 - GitHub：[@jiwenhao0606](https://github.com/jiwenhao0606)
